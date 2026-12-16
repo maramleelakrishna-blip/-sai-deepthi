@@ -1,0 +1,662 @@
+
+:root {
+    --blush: #f5dce3;
+    --ivory: #fff9f3;
+    --rose: #b76e79;
+    --berry: #792c48;
+    --charcoal: #30242a;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--charcoal);
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.announcement {
+    background: var(--berry);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+header {
+    background: var(--ivory);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #ecd8dc;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--berry);
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: var(--rose);
+}
+
+.nav-button,
+.primary-button {
+    display: inline-block;
+    background: var(--berry);
+    color: white;
+    padding: 15px 27px;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.primary-button:hover,
+.nav-button:hover {
+    background: var(--rose);
+    transform: translateY(-3px);
+}
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(120deg, #fff9f3, #f5dce3);
+}
+
+.hero-content {
+    padding: 90px 12%;
+    align-self: center;
+}
+
+.eyebrow,
+.section-label {
+    color: var(--rose);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 5vw, 80px);
+    line-height: 1.15;
+    color: var(--berry);
+    font-weight: 600;
+}
+
+.hero h1 em {
+    color: var(--rose);
+}
+
+.hero-description {
+    margin: 25px 0;
+    line-height: 1.9;
+    max-width: 480px;
+    font-size: 15px;
+}
+
+.heritage {
+    margin-top: 35px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--berry);
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+    background: radial-gradient(
+        ellipse at center,
+        #fbe9ed,
+        #e6b8c6
+    );
+}
+
+.fashion-frame {
+    width: 85%;
+    min-height: 440px;
+    border: 1px solid var(--rose);
+    border-radius: 200px 200px 15px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--berry);
+}
+
+.fashion-frame p {
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.fashion-frame h2 {
+    font-size: clamp(55px, 6vw, 90px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.decorative-star {
+    font-size: 40px;
+    color: var(--rose);
+}
+
+.collections,
+.about,
+.contact {
+    padding: 90px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    color: var(--berry);
+}
+
+.section-description {
+    margin-top: 15px;
+    color: #806e75;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 45px auto 0;
+}
+
+.collection-card {
+    background: white;
+    padding: 45px 20px;
+    border: 1px solid #efdee3;
+    border-radius: 12px;
+    transition: 0.35s;
+}
+
+.collection-card:hover {
+    transform: translateY(-8px);
+    background: var(--blush);
+    box-shadow: 0 15px 35px #792c4815;
+}
+
+.collection-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.collection-card h3 {
+    color: var(--berry);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.collection-card p {
+    font-size: 13px;
+    color: #806e75;
+}
+
+.about {
+    background: var(--blush);
+}
+
+.about > p:not(.section-label) {
+    max-width: 750px;
+    margin: 25px auto;
+    line-height: 1.9;
+}
+
+.owner {
+    margin-top: 35px;
+}
+
+.owner h3 {
+    color: var(--berry);
+    font-size: 25px;
+}
+
+.owner span {
+    font-size: 13px;
+}
+
+.contact p {
+    margin: 20px 0;
+}
+
+.phone {
+    color: var(--berry);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.contact-buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.secondary-button {
+    border: 1px solid var(--berry);
+    color: var(--berry);
+    padding: 15px 27px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.secondary-button:hover {
+    background: var(--blush);
+}
+
+footer {
+    background: var(--berry);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    letter-spacing: 4px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #128c5e;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-size: 13px;
+    box-shadow: 0 5px 20px #0002;
+    z-index: 200;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 65px 7%;
+    }
+
+    .hero-visual {
+        padding: 35px;
+    }
+
+    .fashion-frame {
+        min-height: 340px;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        font-size: 12px;
+    }
+
+    .collections,
+    .about,
+    .contact {
+        padding: 60px 5%;
+    }
+
+    .collection-grid {
+        gap: 12px;
+    }
+
+    .collection-card {
+        padding: 25px 10px;
+    }
+
+    .collection-card h3 {
+        font-size: 19px;
+    }
+
+    .collection-card p {
+        font-size: 11px;
+    }
+}
+
+
+/* Smooth reveal animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav-links a.active {
+    color: var(--berry);
+    font-weight: 600;
+}
+
+/* Floating WhatsApp animation */
+
+.whatsapp-float {
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
+
+/* Elegant decorative animation */
+
+.decorative-star {
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+::selection {
+    background: var(--berry);
+    color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Sai Deepthi Shop Banner */
+
+.shop-banner {
+    padding: 35px 6%;
+    background: var(--ivory);
+}
+
+.shop-banner img {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(121, 44, 72, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.shop-banner img:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 600px) {
+    .shop-banner {
+        padding: 20px 4%;
+    }
+
+    .shop-banner img {
+        border-radius: 10px;
+    }
+}
+
+/* Premium Fashion Collection Cards */
+
+.collection-card {
+    padding: 0;
+    overflow: hidden;
+    background: white;
+}
+
+.collection-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.collection-card:hover img {
+    transform: scale(1.06);
+}
+
+.collection-info {
+    padding: 22px 15px;
+}
+
+.collection-info h3 {
+    margin-bottom: 8px;
+}
+
+.collection-info p {
+    margin-bottom: 12px;
+}
+
+.collection-link {
+    color: var(--berry);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+    .collection-info {
+        padding: 15px 8px;
+    }
+}
+/* Fashion photography */
+
+.hero-visual {
+    padding: 0;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    max-height: 750px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.collection-card {
+    overflow: hidden;
+    padding: 0 0 25px;
+}
+
+.collection-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 20px;
+    transition: transform 0.6s ease;
+}
+
+.collection-card:hover img {
+    transform: scale(1.03);
+}
+
+.collection-card h3,
+.collection-card p {
+    padding: 0 12px;
+}
+
+.collection-icon {
+    padding-top: 35px;
+}
+
+@media (max-width: 900px) {
+    .hero-image {
+        max-height: 550px;
+    }
+}
+
+
+/* Instagram Community Section */
+
+.instagram-section {
+    padding: 85px 6%;
+    text-align: center;
+    background: linear-gradient(
+        135deg, #fff9f3, #f5dce3, #fbe9ed
+    );
+}
+
+.instagram-section > p:not(.section-label) {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.instagram-stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin: 40px auto;
+}
+
+.instagram-stats h3 {
+    color: var(--berry);
+    font-size: 42px;
+}
+
+.instagram-stats span {
+    font-size: 13px;
+    color: #806e75;
+}
+
+.instagram-button {
+    display: inline-block;
+    background: linear-gradient(
+        45deg, #f09433, #dc2743, #bc1888
+    );
+    color: white;
+    padding: 16px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.instagram-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #bc188830;
+}
+
+@media (max-width: 600px) {
+    .instagram-section {
+        padding: 60px 5%;
+    }
+
+    .instagram-stats {
+        gap: 22px;
+    }
+
+    .instagram-stats h3 {
+        font-size: 30px;
+    }
+
+    .instagram-stats span {
+        font-size: 11px;
+    }
+}
+
