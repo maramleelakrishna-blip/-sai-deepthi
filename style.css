@@ -683,3 +683,14 @@ footer p {
     transform: translateY(-3px);
 }
 
+
+/* Collections navigation fix */
+
+html {
+    scroll-behavior: smooth;
+}
+
+#collections {
+    scroll-margin-top: 120px;
+}
+
