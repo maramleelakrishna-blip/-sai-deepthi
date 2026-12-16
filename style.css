@@ -660,3 +660,26 @@ footer p {
     }
 }
 
+
+/* Call Now Button */
+
+.call-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #792c48;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 20px 10px;
+    transition: 0.3s ease;
+}
+
+.call-button:hover {
+    background: #b76e79;
+    transform: translateY(-3px);
+}
+
